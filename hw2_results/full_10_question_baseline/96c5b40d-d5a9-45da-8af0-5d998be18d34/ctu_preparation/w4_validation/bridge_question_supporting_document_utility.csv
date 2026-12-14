@@ -1,0 +1,17 @@
+﻿question_id,target_doc_id,target_doc_title,available_policies,direct_utility,qd_utility,mean_available_policy_utility
+5ab97d0a5542996be202051e,5ab97d0a5542996be202051e::John André,John André,direct_iterative;question_decomposition,1.0,1.0,1.0
+5ac3e0f7554299194317388b,5ac3e0f7554299194317388b::American Beauty (soundtrack),American Beauty (soundtrack),question_decomposition,,1.0,1.0
+5ae143ed55429920d5234360,5ae143ed55429920d5234360::Sergei Aleksandrovich Tokarev,Sergei Aleksandrovich Tokarev,direct_iterative,1.0,,1.0
+5ae143ed55429920d5234360,5ae143ed55429920d5234360::Moscow State University,Moscow State University,direct_iterative,1.0,,1.0
+5ae80919554299540e5a56f6,5ae80919554299540e5a56f6::Isabella Kelly,Isabella Kelly,direct_iterative;question_decomposition,0.8571428571428571,0.8571428571428571,0.8571428571428571
+5ae80919554299540e5a56f6,5ae80919554299540e5a56f6::Cairnburgh Castle,Cairnburgh Castle,direct_iterative;question_decomposition,0.8571428571428571,0.8571428571428571,0.8571428571428571
+5ae518655542993aec5ec139,5ae518655542993aec5ec139::Ken Pruitt,Ken Pruitt,direct_iterative;question_decomposition,0.6666666666666666,0.5797101449275363,0.6231884057971014
+5abc19705542993a06baf86e,5abc19705542993a06baf86e::Halina Reijn,Halina Reijn,direct_iterative;question_decomposition,1.0,0.0,0.5
+5ac3e0f7554299194317388b,5ac3e0f7554299194317388b::American Beauty (1999 film),American Beauty (1999 film),direct_iterative;question_decomposition,0.0,1.0,0.5
+5adef1b35542993a75d263af,5adef1b35542993a75d263af::Ethel Houbiers,Ethel Houbiers,direct_iterative;question_decomposition,0.0,0.8,0.4
+5ae518655542993aec5ec139,5ae518655542993aec5ec139::Florida Senate,Florida Senate,direct_iterative;question_decomposition,0.0,0.6666666666666666,0.3333333333333333
+5adef1b35542993a75d263af,5adef1b35542993a75d263af::Salma Hayek,Salma Hayek,direct_iterative;question_decomposition,0.30000000000000004,0.30000000000000004,0.30000000000000004
+5a73b55855429978a71e9086,5a73b55855429978a71e9086::Gatwick Airport,Gatwick Airport,direct_iterative;question_decomposition,0.19999999999999996,0.19999999999999996,0.19999999999999996
+5a73b55855429978a71e9086,5a73b55855429978a71e9086::Croydon Airport,Croydon Airport,direct_iterative;question_decomposition,0.0,0.0,0.0
+5ab97d0a5542996be202051e,5ab97d0a5542996be202051e::Benedict Arnold,Benedict Arnold,direct_iterative;question_decomposition,0.0,0.0,0.0
+5abc19705542993a06baf86e,5abc19705542993a06baf86e::Black Book (film),Black Book (film),direct_iterative;question_decomposition,0.0,0.0,0.0

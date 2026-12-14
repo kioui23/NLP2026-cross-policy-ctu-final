@@ -1,0 +1,15 @@
+﻿question_id,question_type,target_doc_id,target_doc_title,direct_utility,qd_utility
+5a73b55855429978a71e9086,bridge,5a73b55855429978a71e9086::Croydon Airport,Croydon Airport,0.0,0.0
+5a73b55855429978a71e9086,bridge,5a73b55855429978a71e9086::Gatwick Airport,Gatwick Airport,0.19999999999999996,0.19999999999999996
+5a8753d95542994846c1cd63,comparison,5a8753d95542994846c1cd63::John Updike,John Updike,0.0,0.0
+5ab97d0a5542996be202051e,bridge,5ab97d0a5542996be202051e::John André,John André,1.0,1.0
+5ab97d0a5542996be202051e,bridge,5ab97d0a5542996be202051e::Benedict Arnold,Benedict Arnold,0.0,0.0
+5abc19705542993a06baf86e,bridge,5abc19705542993a06baf86e::Halina Reijn,Halina Reijn,1.0,0.0
+5abc19705542993a06baf86e,bridge,5abc19705542993a06baf86e::Black Book (film),Black Book (film),0.0,0.0
+5ac3e0f7554299194317388b,bridge,5ac3e0f7554299194317388b::American Beauty (1999 film),American Beauty (1999 film),0.0,1.0
+5adef1b35542993a75d263af,bridge,5adef1b35542993a75d263af::Ethel Houbiers,Ethel Houbiers,0.0,0.8
+5adef1b35542993a75d263af,bridge,5adef1b35542993a75d263af::Salma Hayek,Salma Hayek,0.30000000000000004,0.30000000000000004
+5ae518655542993aec5ec139,bridge,5ae518655542993aec5ec139::Ken Pruitt,Ken Pruitt,0.6666666666666666,0.5797101449275363
+5ae518655542993aec5ec139,bridge,5ae518655542993aec5ec139::Florida Senate,Florida Senate,0.0,0.6666666666666666
+5ae80919554299540e5a56f6,bridge,5ae80919554299540e5a56f6::Isabella Kelly,Isabella Kelly,0.8571428571428571,0.8571428571428571
+5ae80919554299540e5a56f6,bridge,5ae80919554299540e5a56f6::Cairnburgh Castle,Cairnburgh Castle,0.8571428571428571,0.8571428571428571

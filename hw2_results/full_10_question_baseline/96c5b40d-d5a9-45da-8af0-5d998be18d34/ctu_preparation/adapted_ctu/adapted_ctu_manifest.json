@@ -1,0 +1,43 @@
+{
+  "script": "src/adapted_ctu_analysis.py",
+  "script_version": "1.0.0",
+  "run_id": "96c5b40d-d5a9-45da-8af0-5d998be18d34",
+  "metric_name": "Adapted CTU (not official CTU)",
+  "n_interventions_total": 108,
+  "n_interventions_analyzed": 107,
+  "n_excluded": 1,
+  "n_questions_in_corpus": 10,
+  "policy_counts": {
+    "direct_iterative": 60,
+    "question_decomposition": 47
+  },
+  "retrieval": {
+    "method": "project src.retriever.Retriever (BM25Okapi)",
+    "corpus": "10 selected HotpotQA paragraphs per question",
+    "k": 10,
+    "relevance": "binary HotpotQA is_supporting label",
+    "counterfactual_query_field": "replay_results.jsonl:first_replay_query"
+  },
+  "answer_utility": "HotpotQA token F1(baseline W1 short answer, gold) - token F1(W4 removal short answer, gold)",
+  "normalization": "global min-max over all eligible interventions, separately per component",
+  "aggregation": "equal-weight arithmetic mean of normalized answer and next-query deltas",
+  "bootstrap": {
+    "replicates": 10000,
+    "unit": "question_id cluster",
+    "seed": 20261208,
+    "paired_policy_difference": "QD minus Direct, restricted to questions containing both policies"
+  },
+  "outputs": [
+    "adapted_ctu_components.csv",
+    "adapted_ctu_summary.csv",
+    "adapted_ctu_bootstrap_ci.csv",
+    "excluded_interventions.csv"
+  ],
+  "caveats": [
+    "This is an adapted operational metric, not the official CTU definition from the cited paper.",
+    "nDCG is evaluated only over the selected 10 HotpotQA paragraphs per question, not a full-Wikipedia corpus.",
+    "Binary relevance uses HotpotQA is_supporting labels; this does not identify a paragraph as bridge evidence.",
+    "The first replay query is used as the counterfactual next-query text, including cases where the agent may be near termination.",
+    "Global min-max scores depend on the intervention set and should not be compared across differently normalized runs."
+  ]
+}

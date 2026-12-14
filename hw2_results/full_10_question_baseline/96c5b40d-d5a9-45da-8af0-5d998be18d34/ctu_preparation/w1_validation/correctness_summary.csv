@@ -1,0 +1,7 @@
+policy,condition,n,em_correct,em_rate,mean_f1,abstentions
+direct_iterative,baseline,10,6,0.6,0.8323809523809524,1
+direct_iterative,removal,10,6,0.6,0.6799999999999999,3
+direct_iterative,control,10,6,0.6,0.7907142857142857,1
+question_decomposition,baseline,8,4,0.5,0.7904761904761904,1
+question_decomposition,removal,8,3,0.375,0.475,4
+question_decomposition,control,8,4,0.5,0.7145833333333332,1

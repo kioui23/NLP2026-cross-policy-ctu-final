@@ -1,0 +1,3 @@
+﻿subset,n_shared_documents,n_questions,spearman_rho,question_cluster_bootstrap_95ci_low,question_cluster_bootstrap_95ci_high,valid_bootstrap_replicates
+all_shared_supporting,14,8,0.33163739613740406,-0.3256067788216643,0.8663778368841604,10000
+bridge_question_supporting,13,7,0.2741181173969311,-0.4598861060881692,0.8448056608476409,10000

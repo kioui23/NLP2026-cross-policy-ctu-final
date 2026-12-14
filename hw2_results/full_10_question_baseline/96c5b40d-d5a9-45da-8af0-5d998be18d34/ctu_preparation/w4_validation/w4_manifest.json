@@ -1,0 +1,47 @@
+{
+  "run_id": "96c5b40d-d5a9-45da-8af0-5d998be18d34",
+  "metric_name": "correctness_based_document_removal_utility",
+  "answer_extraction_model": "gemini-3.5-flash-lite",
+  "answer_extraction_temperature": 0.0,
+  "answer_extraction_prompt_template": "Extract the core answer from the following text.\n\nRules:\n- Return only the answer itself.\n- Do not include explanations.\n- Do not include quotation marks.\n- Preserve names, dates, and important details.\n- If the text contains multiple possible answers, choose the\n  answer that most directly addresses the original question.\n\nOriginal question:\n{question}\n\nGenerated answer:\n{answer}\n",
+  "definition": "baseline short-answer token F1 minus removal short-answer token F1; positive values mean removal reduced answer correctness",
+  "not_official_ctu": true,
+  "interventions_in_source": 108,
+  "eligible_completed_replays": 107,
+  "excluded_interventions": [
+    {
+      "intervention_id": "5579028e-8f82-4878-8bb9-16f32bdf3e07",
+      "reason": "missing_replay"
+    }
+  ],
+  "eligible_by_policy": {
+    "direct_iterative": 60,
+    "question_decomposition": 47
+  },
+  "supporting_label_counts": {
+    "direct_iterative": {
+      "supporting": 18,
+      "non_supporting": 42
+    },
+    "question_decomposition": {
+      "supporting": 16,
+      "non_supporting": 31
+    }
+  },
+  "question_counts_by_policy": {
+    "direct_iterative": 10,
+    "question_decomposition": 8
+  },
+  "bootstrap_replicates": 10000,
+  "bootstrap_unit": "question",
+  "files": [
+    "answer_extractions.jsonl",
+    "intervention_correctness_utility.csv",
+    "supporting_label_utility_summary.csv",
+    "question_level_utility.csv",
+    "shared_supporting_document_utility.csv",
+    "supporting_document_transfer_summary.csv",
+    "bridge_question_supporting_document_utility.csv",
+    "supporting_vs_non_supporting_bootstrap.csv"
+  ]
+}

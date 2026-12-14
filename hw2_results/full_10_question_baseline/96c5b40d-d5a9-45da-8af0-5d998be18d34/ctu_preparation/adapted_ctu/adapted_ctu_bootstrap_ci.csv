@@ -1,0 +1,5 @@
+﻿metric,bootstrap_unit,n_bootstrap_requested,n_bootstrap_valid,ci_95_low,ci_95_high,seed,paired_question_clusters
+mean_direct_iterative,question_id_cluster,10000,10000,0.40199767291873584,0.4842082567469837,20261208,
+mean_question_decomposition,question_id_cluster,10000,10000,0.40213240036715225,0.5803183759279883,20261208,
+mean_all,question_id_cluster,10000,10000,0.4122098539864357,0.5208879094279997,20261208,
+difference_qd_minus_direct_paired,question_id_cluster,10000,10000,-0.009340119199454933,0.12585526552325838,20261208,8

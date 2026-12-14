@@ -1,0 +1,17 @@
+{
+  "run_id": "96c5b40d-d5a9-45da-8af0-5d998be18d34",
+  "condition": "control",
+  "started_at": "2026-12-07T20:35:42+0900",
+  "selected_count": 18,
+  "pending_count": 18,
+  "policies": [
+    "direct_iterative",
+    "question_decomposition"
+  ],
+  "limit": 0,
+  "target_document_restored": true,
+  "replicate_id": "pilot1",
+  "intervention_ids_file": "hw2_results/full_10_question_baseline/96c5b40d-d5a9-45da-8af0-5d998be18d34/ctu_preparation/w1_validation/control_pilot_ids.txt",
+  "corpus_path": "/Users/ashleyyun/Downloads/NLP2026-cross-policy-ctu-main/hw2_results/hotpotqa_documents.json",
+  "resume_behavior": "skip intervention IDs already present in the condition-specific results file"
+}
