@@ -11,8 +11,8 @@
 ### Clone the repository
 
 ```bash
-git clone https://github.com/kioui23/NLP2026-cross-policy-ctu.git
-cd NLP2026-cross-policy-ctu
+git https://github.com/kioui23/NLP2026-cross-policy-ctu-final.git
+cd NLP2026-cross-policy-ctu-final
 ```
 
 ### Create and activate a virtual environment
